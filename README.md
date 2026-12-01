@@ -20,6 +20,7 @@ I like working close to the people who use the software, turning their requireme
 - **Qumra**: Full-Stack Software Engineer (current)
 - **Dubai-based company**: Full-Stack Developer
 - **Indonesia-based company**: Full-Stack Developer
+- **Deloitte**: Technology mentorship program
 
 ## What I can help with
 
