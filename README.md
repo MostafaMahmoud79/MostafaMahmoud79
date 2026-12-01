@@ -42,14 +42,7 @@ I like working close to the people who use the software, turning their requireme
 **AI**: integrating LLM APIs (OpenAI, Anthropic Claude) into products, building MCP servers and tools, and
 using AI coding agents in day-to-day development.
 
-## Featured work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Quran Hifz](https://quran-hifz-ecru.vercel.app)** | Arabic PWA for Quran memorization circles: teachers track students, sessions and attendance; works offline | React, TypeScript, Supabase (PostgreSQL), TanStack Query |
-| **[Queen Scarf](https://queen-scarf.vercel.app)** | Arabic RTL storefront for a fashion brand, with an admin panel and media library | Next.js, TypeScript, Tailwind, AWS S3 |
-
-### Open-source projects
+## Open-source projects
 
 | Project | Description | Live |
 | --- | --- | --- |
