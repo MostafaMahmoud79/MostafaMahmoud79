@@ -21,6 +21,22 @@ I like working close to the people who use the software, turning their requireme
 - **Dubai-based company**: Full-Stack Developer
 - **Indonesia-based company**: Full-Stack Developer
 
+## What I can help with
+
+- **Idea to production**: requirements, UI, API, database, deployment and maintenance, owned end to end.
+- **Working directly with clients (FDE)**: understanding the business problem, then building and adapting the solution around it.
+- **Arabic-first products**: RTL interfaces, bilingual (Arabic / English) apps and correctly printed Arabic text.
+- **Offline-first and real-time apps**: apps that keep working without internet and sync later, live updates over WebSockets.
+- **Web ↔ hardware and desktop**: receipt printers, barcode scanners, cash drawers, and desktop apps with Rust + Tauri.
+- **AI features that fit real workflows**: LLM-powered features, internal tools and MCP integrations.
+- **Improving existing codebases**: performance, refactoring, migrations, tests and documentation.
+
+## How I work
+
+- Small, working increments, with the people involved kept in the loop.
+- Typed, readable code (TypeScript, Rust) and tests where they matter.
+- Decisions and handover notes written down, so the next person isn't guessing.
+
 ## Tech stack
 
 **Languages**
