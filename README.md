@@ -42,17 +42,6 @@ I like working close to the people who use the software, turning their requireme
 **AI**: integrating LLM APIs (OpenAI, Anthropic Claude) into products, building MCP servers and tools, and
 using AI coding agents in day-to-day development.
 
-## Open-source projects
-
-| Project | Description | Live |
-| --- | --- | --- |
-| [Project Dashboard](https://github.com/MostafaMahmoud79/Digital-Hup-Task) | Full-stack dashboard: JWT auth with roles, Next.js API routes + Prisma, stats and charts | [Demo](https://digital-hup-task.vercel.app) |
-| [Interactive Slide Editor](https://github.com/MostafaMahmoud79/interactive-slide-editor) | Drag, resize and reorder slide elements with undo/redo (Redux Toolkit) | [Demo](https://interactive-slide-editor.vercel.app) |
-| [GLC HR Dashboard](https://github.com/MostafaMahmoud79/GLC-Task) | Employees and departments CRUD, charts, activity log, role-based routes | [Demo](https://glc-task.vercel.app) |
-| [Bosta Task](https://github.com/MostafaMahmoud79/bosta-task) | Product listing with filters and pagination, product creation, auth and per-user cart | [Demo](https://bosta-task-teal.vercel.app) |
-| [Task MeetUsar](https://github.com/MostafaMahmoud79/task-meetusar) | Login and dashboard built from a Figma design against a real API | [Demo](https://task-meetusar.vercel.app) |
-| [StoreIt](https://github.com/MostafaMahmoud79/storage_management) | File storage and management: upload, share, organize | [Demo](https://storage-management-green.vercel.app) |
-
 ## Contact
 
 Open to full-stack, software engineering and FDE roles. Reach me through my
