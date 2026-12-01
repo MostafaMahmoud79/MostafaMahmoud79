@@ -7,6 +7,7 @@
 TypeScript · React · Next.js · Node.js · Go · Rust · Python · LLM integrations
 
 <a href="https://mostafa-mahmoud-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/Mostafa-Mahmoud-Frontend"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
 
@@ -61,5 +62,6 @@ using AI coding agents in day-to-day development.
 
 ## Contact
 
-Open to full-stack, software engineering and FDE roles. Reach me through my
+Open to full-stack, software engineering and FDE roles. Reach me on
+[LinkedIn](https://www.linkedin.com/in/Mostafa-Mahmoud-Frontend) or through my
 [portfolio](https://mostafa-mahmoud-portfolio.vercel.app/).
